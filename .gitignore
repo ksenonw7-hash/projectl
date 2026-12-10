@@ -5,3 +5,12 @@ dist/
 !.env.example
 *.log
 backend/data/
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+.expo/
+frontend/android/
+frontend/ios/
+frontend/artifacts/

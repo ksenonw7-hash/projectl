@@ -1,0 +1,28 @@
+{
+  "name": "projectl",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "apk:test": "node frontend/scripts/apk-test.mjs",
+    "apk:cloud": "node frontend/scripts/apk-test.mjs --cloud",
+    "phone:connect": "node frontend/scripts/apk-test.mjs --connect",
+    "postinstall": "npm --prefix backend install",
+    "dev": "npm --prefix backend run dev",
+    "build": "npm --prefix backend run build",
+    "start": "npm --prefix backend start",
+    "typecheck": "npm --prefix backend run typecheck",
+    "test": "npm --prefix backend test",
+    "db:setup": "npm --prefix backend run db:setup",
+    "db:start": "npm --prefix backend run db:start",
+    "db:stop": "npm --prefix backend run db:stop",
+    "db:status": "npm --prefix backend run db:status",
+    "db:migrate": "npm --prefix backend run db:migrate",
+    "mobile:install": "npm --prefix frontend install",
+    "mobile:start": "npm --prefix frontend start",
+    "android": "npm --prefix frontend run android",
+    "android:go": "npm --prefix frontend run android:go",
+    "mobile:typecheck": "npm --prefix frontend run typecheck",
+    "test:mobile": "npm --prefix frontend test",
+    "android:doctor": "npm --prefix frontend run android:doctor"
+  }
+}
