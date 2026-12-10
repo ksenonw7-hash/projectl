@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#654299">
+  <title>Вхід — LNU maps</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="auth-shell">
+    <div class="auth-card">
+      <a class="brand" href="/" aria-label="LNU maps — головна">
+        <img src="/logo.svg" width="54" height="54" alt="">
+        <span>LNU maps</span>
+      </a>
+      <section id="auth" aria-labelledby="page-title">
+        <header class="intro">
+          <h1 id="page-title">Вхід у застосунок</h1>
+          <p id="subtitle">Увійдіть, щоб переглядати свій розклад.</p>
+        </header>
+        <form id="auth-form" novalidate>
+          <div class="field">
+            <label for="email">Електронна пошта</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="Введіть електронну пошту" maxlength="254" required aria-describedby="email-error">
+            <span class="field-error" id="email-error"></span>
+          </div>
+          <div class="field">
+            <label for="password">Пароль</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Введіть пароль" minlength="8" maxlength="128" required aria-describedby="password-error">
+            <span class="field-error" id="password-error"></span>
+          </div>
+          <div class="field" id="confirm-field" hidden>
+            <label for="confirm-password">Повторіть пароль</label>
+            <input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Введіть пароль ще раз" maxlength="128" aria-describedby="confirm-error" disabled>
+            <span class="field-error" id="confirm-error"></span>
+          </div>
+          <p class="message" id="message" role="status" aria-live="polite" hidden></p>
+          <button class="primary" id="submit" type="submit">Увійти</button>
+        </form>
+        <p class="switch"><span id="switch-label">Немає акаунта?</span> <a id="switch-link" href="/register">Зареєструватися</a></p>
+      </section>
+      <section id="account" aria-labelledby="account-title" hidden>
+        <div class="success-mark" aria-hidden="true">✓</div>
+        <header class="intro">
+          <h1 id="account-title">Ви увійшли!</h1>
+          <p id="account-email"></p>
+        </header>
+        <p class="account-note">Ваш акаунт готовий. Розклад з’явиться тут після підключення цієї функції.</p>
+        <button class="primary" id="logout" type="button">Вийти з акаунта</button>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
